@@ -1,6 +1,6 @@
 # ScreenMatch com Spring Data JPA
 
-API REST de estudo para consultar um catálogo de séries e episódios armazenado em PostgreSQL. Evolui o [ScreenMatch no terminal](https://github.com/diegovieiradv/screenmatch-terminal) com persistência e rotas de leitura para a [interface web](https://github.com/diegovieiradv/project-screenmatch-interface).
+API REST de estudo para consultar um catálogo de séries e episódios armazenado em PostgreSQL. Evolui o [ScreenMatch no terminal](https://github.com/diegovieiradv/screenmatch-terminal) com persistência e rotas de leitura para a [interface web](https://github.com/diegovieiradv/screenmatch-web).
 
 ## O que está disponível
 
